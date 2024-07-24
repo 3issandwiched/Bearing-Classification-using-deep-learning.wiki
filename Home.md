@@ -17,6 +17,9 @@ Bearing classification is crucial in various industrial applications to ensure t
 - **Matplotlib**
 - **Google Colab**
 - **Raspberry Pi**
+- **Web Camera**
+- **DC motor**
+- **L298N motor driver**
 
 ## Project Workflow
 
