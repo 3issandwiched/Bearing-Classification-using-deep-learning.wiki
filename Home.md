@@ -16,6 +16,7 @@ Bearing classification is crucial in various industrial applications to ensure t
 - **Seaborn**
 - **Matplotlib**
 - **Google Colab**
+- **Raspberry Pi**
 
 ## Project Workflow
 
@@ -40,11 +41,14 @@ Bearing classification is crucial in various industrial applications to ensure t
 - The model is evaluated on a separate test set, and performance metrics such as accuracy, precision, recall, and F1-score are calculated.
 - Confusion matrix and classification reports are generated to analyze the model's performance.
 
+## Deployment
+- After creating the model, deployment is done using Raspberry Pi.
+- Real-time assessment of bearings is performed by capturing images through the Raspberry Pi camera.
+- The images are tested using the trained model to determine if the bearings are defective or non-defective.
+- Based on the model’s prediction, the system controls the conveyor using a motor driver to sort the bearings accordingly.
+
 ## Key Features
 - **Model Training:** Users can train the model using the provided dataset or their own dataset.
 - **Model Evaluation:** The application provides comprehensive evaluation metrics and visualizations.
 - **Real-time Prediction:** Users can upload images for real-time bearing classification.
-
-
-
-
+- **Deployment on Raspberry Pi:** Real-time assessment and conveyor control based on classification results.
